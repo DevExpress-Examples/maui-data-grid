@@ -49,7 +49,7 @@ namespace PullToRefresh {
         void ExecutePullToRefreshCommand() {
             Task.Factory.StartNew(() => {
                 Thread.Sleep(3000);
-                Device.BeginInvokeOnMainThread(() => {
+                MainThread.BeginInvokeOnMainThread(() => {
                     data.RefreshProducts();
                     Products = data.Products;
                     IsRefreshing = false;

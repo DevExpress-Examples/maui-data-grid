@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFrameworks>net9.0-ios;net9.0-android</TargetFrameworks>
+    <TargetFrameworks>net11.0-ios;net11.0-android</TargetFrameworks>
     <OutputType>Exe</OutputType>
     <UseMaui>true</UseMaui>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -14,10 +14,10 @@
     <!-- Versions -->
     <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
     <ApplicationVersion>1</ApplicationVersion>
-    <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">14.2</SupportedOSPlatformVersion>
-    <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">21.0</SupportedOSPlatformVersion>
+    <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">15.0</SupportedOSPlatformVersion>
+    <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">24.0</SupportedOSPlatformVersion>
     <UseInterpreter Condition="$(TargetFramework.Contains('-ios')) AND '$(Configuration)' == 'Release'">True</UseInterpreter>
-    <MauiVersion>9.0.10</MauiVersion>
+    <MauiVersion>11.0.20</MauiVersion>
   </PropertyGroup>
   <ItemGroup>
     <!-- App Icon -->
@@ -34,13 +34,12 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
-    <PackageReference Include="Microsoft.Maui.Controls.Compatibility" Version="$(MauiVersion)" />
-    <PackageReference Include="DevExpress.Data" Version="24.2.*" />
+    <PackageReference Include="DevExpress.Data" Version="26.2.*" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.2" />
-    <PackageReference Include="DevExpress.Maui.Controls" Version="24.2.*" />
-    <PackageReference Include="DevExpress.Maui.Core" Version="24.2.*" />
-    <PackageReference Include="DevExpress.Maui.Editors" Version="24.2.*" />
-    <PackageReference Include="DevExpress.Maui.DataGrid" Version="24.2.*" />
-    <PackageReference Include="DevExpress.Maui.DataGrid.Export" Version="24.2.*" />
+    <PackageReference Include="DevExpress.Maui.Controls" Version="26.2.*" />
+    <PackageReference Include="DevExpress.Maui.Core" Version="26.2.*" />
+    <PackageReference Include="DevExpress.Maui.Editors" Version="26.2.*" />
+    <PackageReference Include="DevExpress.Maui.DataGrid" Version="26.2.*" />
+    <PackageReference Include="DevExpress.Maui.DataGrid.Export" Version="26.2.*" />
   </ItemGroup>
 </Project>

@@ -48,7 +48,7 @@ namespace LoadMore {
         void ExecuteLoadMoreCommand() {
             Task.Run(() => {
                 Thread.Sleep(1000);
-                Device.BeginInvokeOnMainThread(() => {
+                MainThread.BeginInvokeOnMainThread(() => {
                     data.LoadMoreOrders();
                     Orders = data.Orders;
                     IsRefreshing = false;
